@@ -3,7 +3,7 @@ channel_sources:
 channel_targets:
 - conda-forge main
 cran_mirror:
-- https://cran.r-project.org
+- https://cloud.r-project.org
 libjpeg_turbo:
 - '3'
 libtiff:
@@ -11,7 +11,7 @@ libtiff:
 m2w64_c_compiler:
 - gcc
 m2w64_c_compiler_version:
-- '14'
+- '15'
 pin_run_as_build:
   r-base:
     min_pin: x.x
